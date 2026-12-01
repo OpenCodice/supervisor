@@ -186,7 +186,7 @@ def test_el_workflow_del_supervisor_se_juzga_con_las_reglas_de_poder(juzgar):
     ("conservar_dias = 30", "conservar_dias = 300", "estado"),
     ('org = "OpenCodice"', 'org = "Otra"', "general"),
     ("en_cola_max_min = 120", "en_cola_max_min = 180", "politica"),
-    ('salud = "https://egress-mx.danielcardeenas.workers.dev/salud"', 'salud = "https://example.com/salud"', "workers"),
+    ('salud = "https://egress-mx.constitucion.app/salud"', 'salud = "https://example.com/salud"', "workers"),
     ('token_env = "EGRESS_MX_TOKEN"', 'token_env = "GITHUB_TOKEN"', "workers"),
 ])
 def test_las_secciones_fijas_de_cadenas_toml_no_cambian(juzgar, viejo, nuevo, seccion):

@@ -276,7 +276,7 @@ SALUD = {"ahora": "2026-11-18T12:00:00Z", "sitios": {
 
 def test_salud_del_worker_con_su_token_y_sin_el(cadenas):
     worker = cadenas.workers[0]
-    red = Red([("workers.dev/salud", (200, {}, SALUD))])
+    red = Red([("constitucion.app/salud", (200, {}, SALUD))])
     leido = salud_de(Cliente("token-de-github", transporte=red), worker, {"CONGRESO_ARCHIVO_TOKEN": "del-worker"})
     assert leido["observable"] and leido["sitios"]["gaceta.diputados.gob.mx"] == {
         "pendientes": 12, "pendiente_mas_antigua": "2026-11-18T03:00:00Z", "ultimo_exito": "2026-11-18T02:00:00Z",
@@ -303,7 +303,7 @@ def test_salud_del_worker_que_sale_desde_mexico(cadenas):
     worker = next(w for w in cadenas.workers if w["nombre"] == "egress-mx")
     assert (worker["forma"], worker["pais"], worker["token_env"]) == ("salida", "MX", "EGRESS_MX_TOKEN")
     cuerpo = {"ok": True, "permitidos": 12, "lista_leida": True, "colo": "MEX", "pais": "MX", "colo_entrada": "IAD"}
-    red = Red([("egress-mx.danielcardeenas.workers.dev/salud", (200, {}, cuerpo))])
+    red = Red([("egress-mx.constitucion.app/salud", (200, {}, cuerpo))])
     leido = salud_de(Cliente("token-de-github", transporte=red), worker, {"EGRESS_MX_TOKEN": "del-worker"})
     assert leido == {"observable": True, "salida": {"ok": True, "permitidos": 12, "lista_leida": True, "colo": "MEX", "pais": "MX"}}
     metodo, url, cabeceras, _ = red.pedidos[0]
@@ -319,7 +319,7 @@ def test_salud_del_worker_que_sale_desde_mexico(cadenas):
 def test_la_foto_lleva_la_salud_solo_con_i10_encendida(cadenas, tmp_path):
     con = dataclasses.replace(cadenas, invariantes=cadenas.invariantes | {"I10": True})
     red = _api(cadenas, {})
-    red.rutas.append(("workers.dev/salud", (200, {}, SALUD)))
+    red.rutas.append(("constitucion.app/salud", (200, {}, SALUD)))
     foto = tomar_foto(Cliente("t", transporte=red), con, AHORA, entorno={"CONGRESO_ARCHIVO_TOKEN": "x"})
     assert foto["workers"]["congreso-archivo"]["observable"]
     foto = tomar_foto(Cliente("t", transporte=red), con, AHORA, entorno={})

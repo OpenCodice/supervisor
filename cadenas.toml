@@ -515,7 +515,7 @@ archivo = "deploy.yml"
 [[workers]]
 nombre = "congreso-archivo"
 repo = "congreso-extractor"
-salud = "https://congreso-archivo.danielcardeenas.workers.dev/salud"
+salud = "https://congreso-archivo.constitucion.app/salud"
 token_env = "CONGRESO_ARCHIVO_TOKEN"
 forma = "cola"
 
@@ -524,7 +524,7 @@ forma = "cola"
 [[workers]]
 nombre = "egress-mx"
 repo = "constitucion-extractor"
-salud = "https://egress-mx.danielcardeenas.workers.dev/salud"
+salud = "https://egress-mx.constitucion.app/salud"
 token_env = "EGRESS_MX_TOKEN"
 forma = "salida"
 pais = "MX"
