@@ -1,8 +1,8 @@
 {
   "acciones": {
-    "desplegar-web": 1
+    "lanzar": 1
   },
-  "cuando": "2026-12-02T18:45:27Z",
+  "cuando": "2026-12-02T19:00:31Z",
   "huellas_abiertas": 4,
   "invariantes": {
     "I1": "rota:2",
