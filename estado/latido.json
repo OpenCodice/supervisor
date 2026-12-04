@@ -1,11 +1,11 @@
 {
   "acciones": {
-    "desplegar-web": 1
+    "lanzar": 1
   },
-  "cuando": "2026-12-04T07:58:50Z",
-  "huellas_abiertas": 4,
+  "cuando": "2026-12-04T08:00:28Z",
+  "huellas_abiertas": 5,
   "invariantes": {
-    "I1": "rota:1",
+    "I1": "rota:2",
     "I10": "rota:1",
     "I11": "ok",
     "I12": "ok",
