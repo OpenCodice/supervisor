@@ -2,13 +2,13 @@
   "acciones": {
     "lanzar": 1
   },
-  "cuando": "2026-12-04T00:15:28Z",
+  "cuando": "2026-12-04T00:30:37Z",
   "huellas_abiertas": 3,
   "invariantes": {
-    "I1": "rota:1",
+    "I1": "rota:2",
     "I10": "ok",
     "I11": "ok",
-    "I12": "rota:1",
+    "I12": "sin-observar",
     "I13": "ok",
     "I2": "rota:2",
     "I3": "ok",
@@ -20,6 +20,8 @@
     "I9": "ok"
   },
   "modo": "actuar",
-  "motivos": {},
+  "motivos": {
+    "I12": "congreso-extractor (artefactos): HTTP 500"
+  },
   "sin_observar": []
 }
