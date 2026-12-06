@@ -375,6 +375,9 @@ horario = [
   # La LXV Legislatura (2021-2024) se baja al archivo por capas, detrás de la
   # que está en curso: cada corrida pide las páginas que la anterior descubrió.
   { dias = ["*"], hora = "*:30", inputs = { legislatura = "65", publicar = "no" } },
+  # Y se publica cada domingo con lo que el archivo ya tiene: lo que falta por
+  # bajar espera completo, así que no hace falta saber cuándo terminó.
+  { dias = ["dom"], hora = "06:00", inputs = { legislatura = "65", publicar = "si" } },
 ]
 lanza_horario = true
 max_min = 150

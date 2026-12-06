@@ -40,7 +40,8 @@ def test_el_supervisor_lanza_todo_lo_que_tiene_horario():
         "reconstruir.yml": [{"dias": ["dom"], "hora": "09:00"}],
         "actualizar-congreso.yml": [{"dias": ["*"], "hora": "*:00", "inputs": {"publicar": "no"}},
                                     {"dias": ["*"], "hora": "18:00", "inputs": {"publicar": "si"}},
-                                    {"dias": ["*"], "hora": "*:30", "inputs": {"legislatura": "65", "publicar": "no"}}],
+                                    {"dias": ["*"], "hora": "*:30", "inputs": {"legislatura": "65", "publicar": "no"}},
+                                    {"dias": ["dom"], "hora": "06:00", "inputs": {"legislatura": "65", "publicar": "si"}}],
         "credenciales.yml": lunes("08:00"),
     }
     # Semanal, con una ventana que deja pasar una cita y no dos.
