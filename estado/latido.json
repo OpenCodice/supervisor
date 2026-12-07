@@ -1,9 +1,11 @@
 {
-  "acciones": {},
-  "cuando": "2026-12-07T12:45:26Z",
-  "huellas_abiertas": 1,
+  "acciones": {
+    "lanzar": 3
+  },
+  "cuando": "2026-12-07T13:00:37Z",
+  "huellas_abiertas": 4,
   "invariantes": {
-    "I1": "ok",
+    "I1": "rota:3",
     "I10": "ok",
     "I11": "ok",
     "I12": "ok",
