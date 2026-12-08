@@ -1,10 +1,7 @@
 {
-  "acciones": {
-    "desplegar-web": 1,
-    "lanzar": 1
-  },
-  "cuando": "2026-12-08T18:36:50Z",
-  "huellas_abiertas": 3,
+  "acciones": {},
+  "cuando": "2026-12-08T18:45:28Z",
+  "huellas_abiertas": 2,
   "invariantes": {
     "I1": "ok",
     "I10": "ok",
@@ -17,7 +14,7 @@
     "I5": "ok",
     "I6": "ok",
     "I7": "apagada",
-    "I8": "rota:1",
+    "I8": "ok",
     "I9": "ok"
   },
   "modo": "actuar",
