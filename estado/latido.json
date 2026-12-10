@@ -1,33 +1,25 @@
 {
-  "acciones": {},
-  "cuando": "2026-12-10T07:30:27Z",
-  "huellas_abiertas": 2,
+  "acciones": {
+    "lanzar": 1
+  },
+  "cuando": "2026-12-10T07:45:26Z",
+  "huellas_abiertas": 3,
   "invariantes": {
-    "I1": "sin-observar",
+    "I1": "rota:1",
     "I10": "ok",
-    "I11": "sin-observar",
-    "I12": "sin-observar",
+    "I11": "ok",
+    "I12": "ok",
     "I13": "ok",
     "I2": "rota:2",
-    "I3": "sin-observar",
-    "I4": "sin-observar",
+    "I3": "ok",
+    "I4": "ok",
     "I5": "ok",
-    "I6": "sin-observar",
+    "I6": "ok",
     "I7": "apagada",
     "I8": "ok",
     "I9": "ok"
   },
   "modo": "actuar",
-  "motivos": {
-    "I1": "congreso-extractor: HTTP 502",
-    "I11": "congreso-extractor: HTTP 502",
-    "I12": "congreso-extractor: HTTP 502",
-    "I2": "congreso-extractor: HTTP 502",
-    "I3": "congreso-extractor: HTTP 502",
-    "I4": "congreso-extractor: HTTP 502",
-    "I6": "congreso-extractor: HTTP 502"
-  },
-  "sin_observar": [
-    "congreso-extractor"
-  ]
+  "motivos": {},
+  "sin_observar": []
 }
