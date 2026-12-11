@@ -1,13 +1,9 @@
 {
-  "acciones": {
-    "agotada": 1,
-    "desplegar-web": 1,
-    "lanzar": 1
-  },
-  "cuando": "2026-12-11T05:00:26Z",
-  "huellas_abiertas": 5,
+  "acciones": {},
+  "cuando": "2026-12-11T05:15:36Z",
+  "huellas_abiertas": 3,
   "invariantes": {
-    "I1": "rota:1",
+    "I1": "ok",
     "I10": "rota:1",
     "I11": "ok",
     "I12": "ok",
@@ -18,7 +14,7 @@
     "I5": "ok",
     "I6": "ok",
     "I7": "apagada",
-    "I8": "rota:1",
+    "I8": "ok",
     "I9": "ok"
   },
   "modo": "actuar",
