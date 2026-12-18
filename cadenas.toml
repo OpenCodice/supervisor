@@ -173,7 +173,7 @@ encadenado = true
 cadencias = [{ ventana_h = 192 }]
 horario = [{ dias = ["lun"], hora = "09:00" }]
 lanza_horario = true
-max_min = 420
+max_min = 560
 compuertas = [
   { paso = "Compuertas del arreglo del agente" },
   { paso = "Validar invariantes y trailers en la cabeza del PR (GATE)" },
@@ -449,6 +449,7 @@ max_min = 300
 repo = "constitucion-mexicana"
 prs = [
   { etiqueta = "automatico", rama = '^reforma/cpeum-deteccion-automatica$', prefijo = "reforma/", vigilancia = { repo = "constitucion-extractor", archivo = "vigilar-cpeum.yml" }, revisor = { repo = "constitucion-extractor", archivo = "revisar-pr.yml" } },
+  { etiqueta = "automatico", rama = '^linea/cpeum$', prefijo = "linea/", vigilancia = { repo = "constitucion-extractor", archivo = "vigilar-cpeum.yml" }, revisor = { repo = "constitucion-extractor", archivo = "revisar-pr.yml" } },
 ]
 
 [[datos]]
