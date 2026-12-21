@@ -1,12 +1,14 @@
 {
-  "acciones": {},
-  "cuando": "2026-12-20T23:45:31Z",
-  "huellas_abiertas": 0,
+  "acciones": {
+    "lanzar": 1
+  },
+  "cuando": "2026-12-21T00:00:31Z",
+  "huellas_abiertas": 1,
   "invariantes": {
-    "I1": "ok",
+    "I1": "rota:1",
     "I10": "ok",
     "I11": "ok",
-    "I12": "sin-observar",
+    "I12": "ok",
     "I13": "ok",
     "I2": "ok",
     "I3": "ok",
@@ -18,8 +20,6 @@
     "I9": "ok"
   },
   "modo": "actuar",
-  "motivos": {
-    "I12": "congreso-extractor (artefactos): HTTP 502"
-  },
+  "motivos": {},
   "sin_observar": []
 }
