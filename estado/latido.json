@@ -1,9 +1,11 @@
 {
-  "acciones": {},
-  "cuando": "2026-12-21T00:15:30Z",
-  "huellas_abiertas": 0,
+  "acciones": {
+    "lanzar": 1
+  },
+  "cuando": "2026-12-21T00:45:32Z",
+  "huellas_abiertas": 1,
   "invariantes": {
-    "I1": "ok",
+    "I1": "rota:1",
     "I10": "ok",
     "I11": "ok",
     "I12": "ok",
@@ -14,12 +16,10 @@
     "I5": "ok",
     "I6": "ok",
     "I7": "apagada",
-    "I8": "sin-observar",
+    "I8": "ok",
     "I9": "ok"
   },
   "modo": "actuar",
-  "motivos": {
-    "I8": "historico: HTTP 503"
-  },
+  "motivos": {},
   "sin_observar": []
 }
