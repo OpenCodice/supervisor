@@ -1,8 +1,6 @@
 {
-  "acciones": {
-    "agotada": 1
-  },
-  "cuando": "2026-12-27T05:45:29Z",
+  "acciones": {},
+  "cuando": "2026-12-27T05:52:12Z",
   "huellas_abiertas": 2,
   "invariantes": {
     "I1": "ok",
