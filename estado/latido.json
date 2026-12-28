@@ -2,10 +2,10 @@
   "acciones": {
     "lanzar": 1
   },
-  "cuando": "2026-12-28T06:30:31Z",
+  "cuando": "2026-12-28T06:45:31Z",
   "huellas_abiertas": 3,
   "invariantes": {
-    "I1": "rota:1",
+    "I1": "ok",
     "I10": "ok",
     "I11": "ok",
     "I12": "ok",
